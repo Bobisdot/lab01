@@ -78,7 +78,6 @@ class AccountServiceTest {
         Account acc1 = accountRepository.findById(aliceId).get();
         Account acc2 = accountRepository.findById(aliceId).get();
 
-        // 2. Биринши копияны жаңартып, сақтаймыз (version 0-ден 1-ге өседі)
         acc1.credit(new BigDecimal("200.00"));
         accountRepository.saveAndFlush(acc1);
 
